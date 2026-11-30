@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "0.2",
+	"VersionName": "0.2.1",
 	"FriendlyName": "Spline Based Cameras",
 	"Description": "Cool spline based cameras!",
 	"Category": "Camera",
